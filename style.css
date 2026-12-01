@@ -61,3 +61,6 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 /* A grid item will not shrink below its content (a long hash or a <pre>) unless told to: this stops sideways scrolling on phones */
 .grid > * { min-width: 0; }
 code { overflow-wrap: anywhere; }
+
+.screenshot { margin: 2rem auto; max-width: 52rem; }
+.screenshot img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius); }
